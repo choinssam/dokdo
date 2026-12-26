@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "id": "da377b414c3d31f837438856a960309a68eb271c146e22f4d24a977e8ffee1e8",
+      "files": {
+        "assets/GLTFLoader-CszomrrQ.js": {
+          "sha256": "2b044730e7d05289e3612e6d88247c5ce4c2c78317921b527442ed1e3d96da60",
+          "size": 44909
+        },
+        "assets/SkeletonUtils-CuRFEry0.js": {
+          "sha256": "4cbd841f652789be5b4b5ba01b84a0561773bd39075a512e8192db3a20353675",
+          "size": 458
+        },
+        "assets/index-8zRf9z6D.js": {
+          "sha256": "5957591625920137c2452b3baf20856d3239b4c4a9cee9433f6d9afb34b5a96a",
+          "size": 1356955
+        },
+        "assets/index-M6vdK0B-.css": {
+          "sha256": "487890de33b94285010e6b12c4169987b31804a1eb86c7caa73a8fe0cb039308",
+          "size": 115153
+        },
+        "assets/meshopt_decoder.module-CkuQsJa_.js": {
+          "sha256": "8369818dd03e1db2662d1cc2b939cb546f8977515e8279ddd7f7a7564a8a2fbc",
+          "size": 22406
+        },
+        "assets/qrcode-DoGTbLTp.js": {
+          "sha256": "550e64b5379886f90c0a7ea4e9237ad0eaa00d0f62c4dbc082a5cd64b6e584bb",
+          "size": 21211
+        }
+      }
+    },
+    {
+      "id": "05afa91f5af1003d1016294aca4436ac44eacff1435a0036a334f42d37d07f84",
+      "files": {
+        "assets/GLTFLoader-DxyZxtFW.js": {
+          "sha256": "7d996ecd6c8beebbfa06d1190059713c9a3d85fb106c30fdc5550e402297e1e8",
+          "size": 44909
+        },
+        "assets/SkeletonUtils-CuRFEry0.js": {
+          "sha256": "4cbd841f652789be5b4b5ba01b84a0561773bd39075a512e8192db3a20353675",
+          "size": 458
+        },
+        "assets/index-D5zY51Nx.js": {
+          "sha256": "33e671db72b49159a445c7a390de76eee9184271621537e50d338a0c96045bc7",
+          "size": 1356294
+        },
+        "assets/index-M6vdK0B-.css": {
+          "sha256": "487890de33b94285010e6b12c4169987b31804a1eb86c7caa73a8fe0cb039308",
+          "size": 115153
+        },
+        "assets/meshopt_decoder.module-CkuQsJa_.js": {
+          "sha256": "8369818dd03e1db2662d1cc2b939cb546f8977515e8279ddd7f7a7564a8a2fbc",
+          "size": 22406
+        },
+        "assets/qrcode-DoGTbLTp.js": {
+          "sha256": "550e64b5379886f90c0a7ea4e9237ad0eaa00d0f62c4dbc082a5cd64b6e584bb",
+          "size": 21211
+        }
+      }
+    },
+    {
+      "id": "0a3a5c91b003ebb0fa1fb0fad69300ef738224095b368fa746ee2848d8ab8e24",
+      "files": {
+        "assets/GLTFLoader-BGXHI8su.js": {
+          "sha256": "979b0cac95d83b812f2f67eb49066e992f4f2ac03169e9b773f52cb5bfcf7cb2",
+          "size": 44909
+        },
+        "assets/SkeletonUtils-CuRFEry0.js": {
+          "sha256": "4cbd841f652789be5b4b5ba01b84a0561773bd39075a512e8192db3a20353675",
+          "size": 458
+        },
+        "assets/index-Cc7DmjJw.js": {
+          "sha256": "21c9913f96037f3d7fd69b655877eb5da116b46ec0437b3fc30f6444cbbc681a",
+          "size": 1350530
+        },
+        "assets/index-M6vdK0B-.css": {
+          "sha256": "487890de33b94285010e6b12c4169987b31804a1eb86c7caa73a8fe0cb039308",
+          "size": 115153
+        },
+        "assets/meshopt_decoder.module-CkuQsJa_.js": {
+          "sha256": "8369818dd03e1db2662d1cc2b939cb546f8977515e8279ddd7f7a7564a8a2fbc",
+          "size": 22406
+        },
+        "assets/qrcode-DoGTbLTp.js": {
+          "sha256": "550e64b5379886f90c0a7ea4e9237ad0eaa00d0f62c4dbc082a5cd64b6e584bb",
+          "size": 21211
+        }
+      }
+    }
+  ],
+  "bytes": {
+    "before": 1561092,
+    "after": 4357734,
+    "limit": 33554432
+  }
+}
